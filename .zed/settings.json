@@ -1,0 +1,16 @@
+// Project settings for Zed. See https://zed.dev/docs/configuring-zed
+{
+    "tab_size": 4,
+    "remove_trailing_whitespace_on_save": true,
+    "ensure_final_newline_on_save": true,
+    // Prettier (config in .prettierrc) runs on demand with editor: format (cmd-shift-i).
+    // Flip these to "on" once you've done a one-off format of the whole project.
+    "languages": {
+        "HTML": { "format_on_save": "off" },
+        "CSS": { "format_on_save": "off" },
+        "JavaScript": { "format_on_save": "off" }
+    },
+    "file_types": {
+        "JSON": ["webmanifest"]
+    }
+}

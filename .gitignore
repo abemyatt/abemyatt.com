@@ -1,4 +1,11 @@
-/images
-/game
-/sounds
+# Media kept only on the server (copy down for local dev)
+/cdn/images
+/cdn/game
+/cdn/sounds
+
+# nginx configs and deploy script (local only for now)
+/nginx
+/deploy
+
 .idea
+.DS_Store

@@ -68,12 +68,18 @@ body::before {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background-image: url("../images/my-sheep.png");
+    /* Fallback for browsers without image-set() */
+    background-image: url("../images/my-sheep-2560.webp");
+    background-image: image-set(
+        url("../images/my-sheep-2560.avif") type("image/avif"),
+        url("../images/my-sheep-2560.webp") type("image/webp")
+    );
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     z-index: -1;
 }
+
 
 header {
     grid-area: header;

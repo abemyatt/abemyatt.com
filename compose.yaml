@@ -1,0 +1,11 @@
+# Local dev server. Mounts each folder at the same path it has in production.
+#   docker compose up   ->  http://localhost:8080  (CDN at http://cdn.localhost:8080)
+services:
+  web:
+    image: nginx:stable-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./site:/var/www/abemyatt:ro
+      - ./cdn:/var/www/cdn:ro
+      - ./nginx/dev.conf:/etc/nginx/conf.d/default.conf:ro
