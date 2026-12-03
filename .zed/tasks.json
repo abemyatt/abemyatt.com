@@ -5,28 +5,28 @@
         "command": "docker compose up",
         "use_new_terminal": true,
         "allow_concurrent_runs": false,
-        "reveal": "always"
+        "reveal": "always",
     },
     {
         "label": "dev: stop nginx",
-        "command": "docker compose down"
+        "command": "docker compose down",
     },
     {
         "label": "dev: reload nginx config",
-        "command": "docker compose exec web nginx -t && docker compose exec web nginx -s reload"
+        "command": "docker compose exec web nginx -t && docker compose exec web nginx -s reload",
     },
     {
         "label": "dev: open site",
-        "command": "open http://localhost:8080"
+        "command": "open http://localhost:8080",
     },
     {
         "label": "dev: open current page",
-        "command": "f=\"${ZED_RELATIVE_FILE#site/}\"; f=\"${f%.html}\"; f=\"${f%index}\"; open \"http://localhost:8080/$f\""
+        "command": "f=\"${ZED_RELATIVE_FILE#site/}\"; f=\"${f%.html}\"; f=\"${f%index}\"; open \"http://localhost:8080/$f\"",
     },
     {
         "label": "deploy to server",
         "command": "./deploy/deploy.sh",
         "use_new_terminal": true,
-        "reveal": "always"
-    }
+        "reveal": "always",
+    },
 ]

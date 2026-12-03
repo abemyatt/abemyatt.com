@@ -10,10 +10,10 @@
 
 ## Layout
 
-| Folder  | Served from         | URL                            |
-| ------- | ------------------- | ------------------------------ |
-| `site/` | `/var/www/abemyatt` | https://www.abemyatt.com       |
-| `cdn/`  | `/var/www/cdn`      | https://cdn.abemyatt.com       |
+| Folder  | Served from         | URL                      |
+| ------- | ------------------- | ------------------------ |
+| `site/` | `/var/www/abemyatt` | https://www.abemyatt.com |
+| `cdn/`  | `/var/www/cdn`      | https://cdn.abemyatt.com |
 
 Pages are served without the `.html` extension, e.g. `site/cars/mazda.html` → `/cars/mazda`.
 Links use root-absolute paths (`/about`, `/cars/mazda`).
