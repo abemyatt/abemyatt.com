@@ -21,7 +21,8 @@
     },
     {
         "label": "dev: open current page",
-        "command": "f=\"${ZED_RELATIVE_FILE#site/}\"; f=\"${f%.html}\"; f=\"${f%index}\"; open \"http://localhost:8080/$f\"",
+        "env": { "PAGE": "$ZED_RELATIVE_FILE" },
+        "command": "p=\"${PAGE#site/}\"; p=\"${p%.html}\"; p=\"${p%index}\"; open \"http://localhost:8080/$p\"",
     },
     {
         "label": "deploy to server",
