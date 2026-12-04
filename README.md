@@ -15,8 +15,7 @@
 | `site/` | `/var/www/abemyatt` | https://www.abemyatt.com |
 | `cdn/`  | `/var/www/cdn`      | https://cdn.abemyatt.com |
 
-Pages are served without the `.html` extension, e.g. `site/cars/mazda.html` → `/cars/mazda`.
-Links use root-absolute paths (`/about`, `/cars/mazda`).
+The site is a single page (`site/index.html`). Old `/about` and `/cars` URLs redirect to `/`.
 
 `cdn/images`, `cdn/game` and `cdn/sounds` aren't in the repo; copy them from the server for local dev.
 
